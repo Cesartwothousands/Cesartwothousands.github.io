@@ -59,3 +59,7 @@ section + section { margin-top: 44px; }
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
 }
+
+.talk-figure { margin: 16px 0; }
+.talk-figure img { display: block; width: 100%; height: auto; border: 1px solid #dce1e5; }
+.talk-figure figcaption { margin-top: 6px; font-size: 0.9rem; }
