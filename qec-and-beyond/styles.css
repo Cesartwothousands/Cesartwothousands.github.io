@@ -19,8 +19,7 @@ h2 { margin: 0 0 10px; font-size: 26px; }
 h3 { margin: 0 0 12px; font-size: 21px; }
 p { margin: 0 0 16px; }
 .lead { max-width: 760px; color: #555; }
-.next-session { padding: 16px 20px; border-left: 4px solid #386638; background: #f5f7f8; }
-.site-nav { display: flex; gap: 24px; margin-top: 24px; border-bottom: 1px solid #dce1e5; }
+.site-nav { display: flex; flex-wrap: wrap; gap: 4px 24px; margin-top: 24px; border-bottom: 1px solid #dce1e5; }
 .site-nav a { padding: 8px 0 12px; text-decoration: none; }
 .site-nav a[aria-current="page"] { border-bottom: 3px solid #386638; color: #2b3c4b; font-weight: 600; }
 section + section { margin-top: 44px; }
@@ -32,6 +31,9 @@ section + section { margin-top: 44px; }
 .poster-preview img { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; }
 .poster-body { padding: 22px 24px 24px; }
 .poster-body > p { color: #555; }
+.season-recap { display: grid; grid-template-columns: 3fr 2fr; align-items: center; }
+.season-recap .poster-preview { height: 100%; border: 0; border-right: 1px solid #dce1e5; }
+.season-recap .poster-preview img { width: 100%; }
 .pdf-link { display: inline-block; font-weight: 600; }
 .speaker { margin-bottom: 2px; font-weight: 600; }
 .affiliation { margin-bottom: 14px; color: #666; font-size: 14px; }
@@ -54,6 +56,8 @@ section + section { margin-top: 44px; }
     .back-link { margin-bottom: 28px; }
     .poster-grid { grid-template-columns: 1fr; gap: 20px; }
     .poster-preview { height: 360px; padding: 16px; }
+    .season-recap { grid-template-columns: 1fr; }
+    .season-recap .poster-preview { height: auto; border-right: 0; border-bottom: 1px solid #dce1e5; }
     .poster-body { padding: 20px; }
 }
 @media (prefers-reduced-motion: reduce) {
